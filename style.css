@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@200;400;600&display=swap');
+
+:root {
+    --bg-color: #FAF9F6;      /* Nude Beige */
+    --card-bg: #FFFFFF;       /* Pure White */
+    --accent-pink: #E8B4B8;   /* Dusty Rose */
+    --text-main: #4A3731;     /* Espresso */
+    --text-light: #A79288;    /* Taupe */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* JavaScript-ready Cursor Glow */
+#magic-cursor {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(232,180,184,0.15) 0%, rgba(250,249,246,0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+header h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 5rem;
+    font-weight: 400;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+header p {
+    font-weight: 200;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color: var(--text-light);
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 50px;
+    border-radius: 2px; /* Sharp, modern boutique edges */
+    margin-bottom: 40px;
+    box-shadow: 20px 20px 60px #d9d9d9, -20px -20px 60px #ffffff;
+    border-left: 1px solid var(--accent-pink);
+    transition: 0.5s ease;
+}
+
+.card:hover {
+    transform: translateX(10px);
+}
+
+h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background: transparent;
+    border: 1px solid var(--accent-pink);
+    color: var(--text-main);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--accent-pink);
+    color: white;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Asrar Khrais • Senior Portfolio</title>
+    <style>
+        /* This is the Brute Force Style - It cannot be ignored by the browser */
+        @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;1,400&family=Montserrat:wght@300;600&display=swap');
+
+        body {
+            background-color: #FDFBF7 !important; /* Creamy Beige */
+            color: #4A3731;
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: #FFF0F5; /* Blush Pink */
+            border-radius: 40px;
+            border: 2px solid #FADADD;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-family: 'Bodoni Moda', serif;
+            font-size: 4rem;
+            color: #AD1457; /* Rose Pink */
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(216, 27, 96, 0.05);
+            border-left: 5px solid #E8B4B8;
+        }
+
+        h3 {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            color: #880E4F;
+        }
+
+        .tag {
+            background: #FCE4EC;
+            color: #AD1457;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="magic-cursor"></div>
+
+    <div class="container">
+        <header>
+            <p id="greeting" style="letter-spacing: 3px; color: #A79288;">WELCOME</p>
+            <h1>Asrar Khrais</h1>
+            <p>Computer Science Senior • Class of 2026 • <a href="https://www.linkedin.com/in/asrar-khrais-0103aa335/" target=""_blank" rel="noopener noreferrer"> Visit my LinkedIn Profile</a>
+</p>
+        </header>
+
+        <div class="card">
+            <h3>Senior Narrative</h3>
+            <p>I am a final-year CS student. I speak <strong>English and Arabic</strong>, 
+                I am a Computer Science student at the University of North Florida, expected to graduate in Fall 2026. 
+                I have experience in Java, Python, SQL, HTML/CSS, JavaScript, PHP, COBOL, and some exposure to AI. 
+                I enjoy building projects that solve real-world problems and combining logic, creativity, and coding.
+                 In my free time, I like exploring new technologies and improving my programming skills.
+            </p>
+            <div style="margin-top: 15px;">
+                <span class="tag">Bilingual</span>
+                <span class="tag">z/OS</span>
+                <span class="tag">COBOL</span>
+            </div>
+        </div>
+
+<section id="projects">
+    <h2 style="color: #AD1457; text-align: center; font-size: 2.5rem; margin-top: 60px;">Technical Projects</h2>
+
+    <div class="project-card">
+        <span class="tag">PYTHON 3.11</span>
+        <span class="tag">AI LOGIC</span>
+        <h3 style="color: #880E4F;">01. Pokémon Colosseum Battle Engine</h3>
+        <p>I developed a command-line battle simulator that mimics the Indigo League. The program uses Object-Oriented Programming (OOP) to manage 82 unique Pokemon and their moves.</p>
+        
+        
+
+        <p><b>Technical Achievement:</b> I implemented a First-In-First-Out (FIFO) Queue to manage team transitions and a specialized damage formula that calculates STAB (Same Type Attack Bonus) and Type Effectiveness.</p>
+        
+        <div class="code-display">
+
+            <div class="project-card">
+        <span class="tag">COBOL</span>
+        <span class="tag">IBM z/OS</span>
+        <h3 style="color: #880E4F;">02. Mainframe Mortgage Analysis</h3>
+        <p>For my enterprise systems course, I built a COBOL application on the IBM z/OS Mainframe to handle financial data processing.</p>
+        
+        
+
+        <p><b>Technical Achievement:</b> The system automates mortgage amortization schedules and interest calculations using JCL for batch execution, ensuring 100% accuracy for large financial datasets.</p>
+        
+        <div class="code-display">
+
+    <script>
+        // Dynamic greeting
+        const hour = new Date().getHours();
+        const g = document.getElementById('greeting');
+        if (hour < 12) g.innerText = "GOOD MORNING";
+        else if (hour < 18) g.innerText = "GOOD AFTERNOON";
+        else g.innerText = "GOOD EVENING";
+    </script>
+</body>
+</html>
